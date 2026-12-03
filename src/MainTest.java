@@ -3,7 +3,8 @@ import static org.junit.jupiter.api.Assertions.*;
 class MainTest {
 
     @org.junit.jupiter.api.Test
-    void main() {
+    public static void main(String[] args) {
+
     }
 
     @org.junit.jupiter.api.Test
